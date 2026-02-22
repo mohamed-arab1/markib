@@ -1,0 +1,140 @@
+/* تخصيص SweetAlert2 للعربية */
+.swal2-popup-arabic {
+  direction: rtl;
+  text-align: right;
+  font-family: inherit;
+}
+
+.swal2-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.swal2-content {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.swal2-confirm-arabic,
+.swal2-cancel-arabic {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 0.75rem;
+  transition: all 0.2s;
+}
+
+.swal2-confirm-arabic:hover {
+  transform: scale(1.05);
+}
+
+.swal2-cancel-arabic:hover {
+  transform: scale(1.05);
+}
+
+/* Dark mode support */
+.dark .swal2-popup {
+  background-color: #1e293b;
+  color: #f1f5f9;
+}
+
+.dark .swal2-title {
+  color: #f1f5f9;
+}
+
+.dark .swal2-content {
+  color: #cbd5e1;
+}
+
+.dark .swal2-confirm {
+  background-color: #14b8a6;
+}
+
+.dark .swal2-cancel {
+  background-color: #64748b;
+}
+
+/* نافذة إلغاء الحجز - حقل السبب والدروب داون */
+.cancel-reason-textarea {
+  width: 100%;
+  min-height: 88px;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  color: #1e293b;
+  font-size: 1rem;
+  line-height: 1.5;
+  resize: vertical;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.cancel-reason-textarea::placeholder {
+  color: #94a3b8;
+}
+.cancel-reason-textarea:focus {
+  outline: none;
+  border-color: #14b8a6;
+  box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.2);
+}
+
+.cancel-refund-select {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 2.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e2e8f0;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 0.75rem center;
+  background-size: 1.25rem;
+  color: #1e293b;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  direction: rtl;
+  text-align: right;
+}
+.cancel-refund-select:focus {
+  outline: none;
+  border-color: #14b8a6;
+  box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.2);
+}
+.cancel-refund-select option {
+  padding: 0.5rem 1rem;
+  background: #fff;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+/* Dark mode لنافذة إلغاء الحجز */
+.dark .cancel-reason-textarea {
+  border-color: #475569;
+  background: #334155;
+  color: #f1f5f9;
+}
+.dark .cancel-reason-textarea::placeholder {
+  color: #94a3b8;
+}
+.dark .cancel-reason-textarea:focus {
+  border-color: #2dd4bf;
+  box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.25);
+}
+
+.dark .cancel-refund-select {
+  border-color: #475569;
+  background-color: #334155;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 1.25rem;
+  color: #f1f5f9;
+}
+.dark .cancel-refund-select:focus {
+  border-color: #2dd4bf;
+  box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.25);
+}
+.dark .cancel-refund-select option {
+  background: #334155;
+  color: #f1f5f9;
+}
